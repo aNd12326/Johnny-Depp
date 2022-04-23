@@ -5,6 +5,9 @@ import Testimony from './components/character/Testimony';
 import About from './components/about/About';
 import Contact from './components/contact/Contact';
 import Movies from './components/movies/Movies';
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 function App() {
   return (
